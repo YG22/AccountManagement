@@ -6,9 +6,9 @@ namespace AccountManagement1
 {
     public class Customer
     {
-        public int id; // ת"ז של הלקוח
-        public string name; // שם הלקוח
-        public string phoneNumber; // מספר פלאפון של הלקוח
+        private int id; // ת"ז של הלקוח
+        private string name; // שם הלקוח
+        private string phoneNumber; // מספר פלאפון של הלקוח
 
         public Customer(int id, string name, string phoneNumber)
         {
